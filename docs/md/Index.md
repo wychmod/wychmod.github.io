@@ -159,7 +159,7 @@
     <span class="sm-domain-num">05</span>
     <span class="sm-domain-body">
       <span class="sm-domain-title"><i class="sm-dot" style="background:var(--kg-4)" aria-hidden="true"></i>AI 与 Agent</span>
-      <span class="sm-domain-desc">AI 编程方法论、前端设计工程化、Agent 模式、协议工程、参考架构、大模型应用与 ML/DL。</span>
+      <span class="sm-domain-desc">AI 编程方法论、前端设计工程化、Agent 模式、协议工程、参考架构、大模型应用、ML/DL 与 FDE 交付实战。</span>
     </span>
     <span class="sm-domain-arrow" aria-hidden="true">↓</span>
   </summary>
@@ -176,6 +176,13 @@
     <li><a href="#/md/05-AI与Agent/30-参考架构/Alembic数据库迁移.md">Alembic 数据库迁移</a><span>SQLAlchemy 迁移工具</span></li>
     <li><a href="#/md/05-AI与Agent/40-大模型应用.md">大模型应用</a><span>GPT 演进 + Embedding + NLP</span></li>
     <li><a href="#/md/05-AI与Agent/50-ML与DL基础.md">ML 与 DL 基础</a><span>目标检测 + YOLOv5 + 2026 路径</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/README.md">FDE 实战笔记 · 导读</a><span>6 章：从进场到产品化</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/00-认知篇-FDE是什么.md">FDE 认知篇</a><span>两把尺子 + 六道坎</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/10-进场篇-真问题与信任.md">FDE 进场篇</a><span>五个现场动作 + 北极星三条件</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/20-施工篇-从Demo到生产.md">FDE 施工篇</a><span>MVP/MVA + 评估驱动 + 治理</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/30-沉淀篇-产品化与知识资产.md">FDE 沉淀篇</a><span>内外环 + 私有知识 + OLA</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/40-复盘与行业篇.md">FDE 复盘与行业篇</a><span>五步复盘 + 四类行业打法</span></li>
+    <li><a href="#/md/05-AI与Agent/70-FDE实战/50-成长篇-能力与职业.md">FDE 成长篇</a><span>一纵一横一软 + 四轮面试</span></li>
   </ul>
 </details>
 

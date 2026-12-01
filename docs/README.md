@@ -14,39 +14,39 @@
   </div>
   <div class="home-recent-list">
     <!-- 序号由 CSS counter 按 DOM 顺序自动生成, 维护时只增删行, 不要手写编号 -->
-    <a class="home-recent-row" data-motion="fade-up" href="#/md/10-项目实战/04-DSH任务派发插件/00-项目全景与阅读地图.md">
+    <a class="home-recent-row" data-motion="fade-up" href="#/md/05-AI与Agent/70-FDE实战/README.md">
       <span class="home-recent-num"></span>
       <div class="home-recent-main">
-        <h3 class="home-recent-title">DSH 任务派发插件：项目全景与阅读地图</h3>
-        <p class="home-recent-excerpt">21 篇拆解一个 DSH 派发插件：从怎么装上，到主会话派活、子会话干活、报告自己回来、过程看得见。</p>
+        <h3 class="home-recent-title">FDE 实战笔记：6 章从进场到产品化</h3>
+        <p class="home-recent-excerpt">从 FDE 是什么、怎么进场，到评估、上生产、定价与职业选择，一组可以当项目手册用的笔记。</p>
       </div>
       <div class="home-recent-meta">
-        <span class="home-recent-cat" style="--cat-color:var(--kg-9)">项目实战</span>
-        <span class="home-recent-date">2026-11-22</span>
+        <span class="home-recent-cat" style="--cat-color:var(--kg-4)">AI 与 Agent</span>
+        <span class="home-recent-date">2026-12-01</span>
       </div>
       <span class="home-recent-arrow" aria-hidden="true">→</span>
     </a>
-    <a class="home-recent-row" data-motion="fade-up" href="#/md/10-项目实战/04-DSH任务派发插件/06-路由模式与提示词契约.md">
+    <a class="home-recent-row" data-motion="fade-up" href="#/md/05-AI与Agent/70-FDE实战/00-认知篇-FDE是什么.md">
       <span class="home-recent-num"></span>
       <div class="home-recent-main">
-        <h3 class="home-recent-title">路由模式与提示词契约：两起事故换来的硬约束</h3>
-        <p class="home-recent-excerpt">「派了活自己又干一遍」与「连等 33 分钟零产出」，以及结构性约束与提示词的分界线。</p>
+        <h3 class="home-recent-title">FDE 认知篇：它是什么，为什么是现在</h3>
+        <p class="home-recent-excerpt">用「对什么结果负责、做完沉淀了什么」两把尺子，分清咨询、外包、实施与售前。</p>
       </div>
       <div class="home-recent-meta">
-        <span class="home-recent-cat" style="--cat-color:var(--kg-9)">项目实战</span>
-        <span class="home-recent-date">2026-11-22</span>
+        <span class="home-recent-cat" style="--cat-color:var(--kg-4)">AI 与 Agent</span>
+        <span class="home-recent-date">2026-12-01</span>
       </div>
       <span class="home-recent-arrow" aria-hidden="true">→</span>
     </a>
-    <a class="home-recent-row" data-motion="fade-up" href="#/md/10-项目实战/04-DSH任务派发插件/13-亮点、适用场景与推荐结论.md">
+    <a class="home-recent-row" data-motion="fade-up" href="#/md/05-AI与Agent/70-FDE实战/50-成长篇-能力与职业.md">
       <span class="home-recent-num"></span>
       <div class="home-recent-main">
-        <h3 class="home-recent-title">DSH 派发插件：亮点、适用场景与推荐结论</h3>
-        <p class="home-recent-excerpt">十条横切亮点、十三条可迁移模式、适用与不适用地图，以及「不建议用」的明确边界。</p>
+        <h3 class="home-recent-title">FDE 成长篇：能力、面试与职业选择</h3>
+        <p class="home-recent-excerpt">一纵、一横、一软，加上本体建模；四轮面试、按起点补课与什么时候别做。</p>
       </div>
       <div class="home-recent-meta">
-        <span class="home-recent-cat" style="--cat-color:var(--kg-9)">项目实战</span>
-        <span class="home-recent-date">2026-11-22</span>
+        <span class="home-recent-cat" style="--cat-color:var(--kg-4)">AI 与 Agent</span>
+        <span class="home-recent-date">2026-12-01</span>
       </div>
       <span class="home-recent-arrow" aria-hidden="true">→</span>
     </a>
@@ -243,7 +243,7 @@
         <span class="sm-domain-num">05</span>
         <span class="sm-domain-body">
           <span class="sm-domain-title"><i class="sm-dot" style="background:var(--kg-4)" aria-hidden="true"></i>AI 与 Agent</span>
-          <span class="sm-domain-desc">AI 编程方法论、前端设计工程化、Agent 模式、协议工程、参考架构、大模型应用与 ML/DL。</span>
+          <span class="sm-domain-desc">AI 编程方法论、前端设计工程化、Agent 模式、协议工程、参考架构、大模型应用、ML/DL 与 FDE 交付实战。</span>
         </span>
         <span class="sm-domain-arrow" aria-hidden="true">↓</span>
       </summary>
@@ -260,6 +260,13 @@
         <li><a href="#/md/05-AI与Agent/30-参考架构/Alembic数据库迁移.md">Alembic 数据库迁移</a><span>SQLAlchemy 迁移工具</span></li>
         <li><a href="#/md/05-AI与Agent/40-大模型应用.md">大模型应用</a><span>GPT 演进 + Embedding + NLP</span></li>
         <li><a href="#/md/05-AI与Agent/50-ML与DL基础.md">ML 与 DL 基础</a><span>目标检测 + YOLOv5 + 2026 路径</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/README.md">FDE 实战笔记 · 导读</a><span>6 章：从进场到产品化</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/00-认知篇-FDE是什么.md">FDE 认知篇</a><span>两把尺子 + 六道坎</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/10-进场篇-真问题与信任.md">FDE 进场篇</a><span>五个现场动作 + 北极星三条件</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/20-施工篇-从Demo到生产.md">FDE 施工篇</a><span>MVP/MVA + 评估驱动 + 治理</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/30-沉淀篇-产品化与知识资产.md">FDE 沉淀篇</a><span>内外环 + 私有知识 + OLA</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/40-复盘与行业篇.md">FDE 复盘与行业篇</a><span>五步复盘 + 四类行业打法</span></li>
+        <li><a href="#/md/05-AI与Agent/70-FDE实战/50-成长篇-能力与职业.md">FDE 成长篇</a><span>一纵一横一软 + 四轮面试</span></li>
       </ul>
     </details>
     <!-- 06 软件工程 -->
