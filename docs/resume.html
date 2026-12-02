@@ -107,7 +107,7 @@
           <h2><span class="resume-section-no">01</span>个人简介</h2>
           <div class="resume-entry-body">
             <p>
-              京东政企事业部在职 2 年的 <strong>AI 应用开发 / 测试开发工程师</strong>，北石化人工智能研究院硕士，现任政企供应链业务线质量负责人(P5)。在传统业务团队里主导过从 0 到 1 的 AI 化转型：<strong>dongTDD 大模型用例生成 skill</strong> 研发、<strong>BAGENT AI 产品评测体系</strong> 建设、<strong>精准测试平台</strong> 与 <strong>供应链全链路压测</strong> 等核心项目。
+              京东政企事业部在职 2 年的 <strong>AI 应用开发 / 测试开发工程师</strong>，北石化人工智能研究院硕士，现任政企供应链业务线质量负责人(P5)。推动测试流程 AI 化，主导 <strong>ai-skill-kit</strong> B 交易 Skill 合集和 <strong>BAGENT AI 产品评测体系</strong> 建设，深度参与 <strong>dongTDD 大模型用例生成</strong>，并负责精准测试平台与供应链全链路压测。
             </p>
             <p>
               在 AI 工程化层面，我沉淀了一套 <strong>“架构师 + AI 工程团队”工作流</strong>：用 13 章节的 <strong>Harness / CLAUDE.md 模板</strong> 把项目背景、架构决策、代码组织、外部调用、部署、缓存、数据库、扩展路径、接口规范、行为指令一次性收敛为 AI 可直接执行的契约；用 <strong>SDD 收敛需求 + TDD 锁住行为</strong> 串联从 0 到 1 的产品开发。
@@ -132,6 +132,7 @@
               <h4>AI 化转型一号位（测试域大模型落地）</h4>
               <ul>
                 <li>担任京东政企与 B 交易“AI 化测试”一号位，深度参与集团 <strong>dongTDD 大模型用例生成 skill</strong> 的研发与工程化落地，针对政企业务编写模板 skill 与定制 skill，实现 MBT 用例生成从 0 到 1 突破。</li>
+                <li>熟悉 dongTDD 的语义增强抽象语法树（AST）解析流程，结合变更影响可视化和链路差异分析，识别受影响的测试场景并推荐相关用例。</li>
                 <li>主导大模型 <strong>PRD/TRD 解析 → 文本 / 自动化 / UI 用例</strong> 全链路闭环；同步推进 AI 代码扫描、需求分析、资损分析能力建设。</li>
                 <li>把“AI 辅助开发”沉淀为 <strong>团队可复用的 Harness / 上下文工程范式</strong>：以 13 章节 CLAUDE.md 模板收敛项目背景、架构决策、代码组织、接口规范、行为指令，把个人能力转化为团队产能。</li>
                 <li>日常工作流采用 <strong>SDD(规格驱动) + TDD(行为驱动)</strong> 双轨，<strong>三步检查法（意图→质量→边界）</strong> 对 AI 输出进行标准化验收。</li>
@@ -144,6 +145,19 @@
                 <li>主导 AI 评测平台开发，沉淀结构化评测数据集与评分规则；参与 prompt 调优与模型效果对比验证，输出性能基线与扩容建议。</li>
               </ul>
 
+              <h4>ToB Agent 与系统功能测试</h4>
+              <ul>
+                <li>参与企业采购与商品运营场景的 Agent 和系统功能测试，覆盖 <strong>AI 标书制作、方案助手、AI 预算规划</strong>，以及 <strong>同款助手、AI 同品识别、AI 商品规划</strong>，并测试文生图功能。</li>
+              </ul>
+
+              <h4>AI 评测数据与 Web UI 自动化</h4>
+              <ul>
+                <li>掌握 <strong>DongEval 评测数据飞轮</strong>，结合规则构造与模型生成扩充评测样本，清洗流量数据并沉淀 Bad Case，补充回归评测集。</li>
+                <li>掌握 <strong>DongGUI 的 Web UI 用例生成与执行流程</strong>，结合 GUI Agent 与视觉模型理解测试描述并生成用例。用例设计 Agent 从 PRD 提取测试点和用例，Case 生成 Agent 将录制记录或用例描述转换为 JS / YAML 可执行用例。</li>
+                <li>物料构造 Agent 分析测试场景并自动准备数据，自动执行 Agent 运行用例并通过广度优先搜索（BFS）遍历页面。校验引擎 Agent 负责 UI 图像 Diff、埋点分析与功能校验。</li>
+                <li>Case 诊断 Agent 对失败用例归因并辅助修复，报告统计 Agent 分析多版本指标并给出改进建议。</li>
+              </ul>
+
               <h4>政企持续交付体系一号位</h4>
               <ul>
                 <li>主导政企领域从“无门禁”到“分阶段持续交付”的流程变革，落地代码扫描、开发测试门禁、上线流水线，覆盖 <strong>200+ 应用</strong>，政企交付管控数据常年位列集团前二。</li>
@@ -152,8 +166,15 @@
 
               <h4>政企供应链业务线质量负责人（性能压测核心）</h4>
               <ul>
-                <li>负责商品、价格、库存等核心链路大促备战与日常全链路压测、性能评估，保障大促峰值稳定。</li>
-                <li>担任大数据测试一号位，发现多起数据问题，编写多条资损防控脚本，形成可复用数据比对与资损扫描工具集。</li>
+                <li>负责商品、价格、库存等核心链路的日常上线验证与大促备战，覆盖<strong>流量录制回放、差异比对和全链路压测</strong>，保障大促峰值稳定。</li>
+                <li>通过 Agent 录制 HTTP / RPC 流量并采集链路样本，回放后执行 JSON Diff，按规则过滤无关差异。线上全链路压测中，通过压测标记区分 MQ 回放流量，使用影子库隔离压测数据。</li>
+                <li>按场景选择施压源，使用录制流量或自编脚本构造负载，编排预热任务与压测部署。采用并发压测探测容量上限，以固定 RPS 验证目标流量下的稳定性。</li>
+                <li>结合 QPS、TPS 评估吞吐，以 P99 / P99.9 识别尾延迟，排查 GC、锁竞争等潜在原因，并核对多端峰值与发压节奏、流量重复计量及共享缓存键的影响。</li>
+                <li>参与<strong>故障演练</strong>，熟悉主机资源压力（CPU、内存、磁盘空间与 I/O）、网络延迟、丢包与中断、进程假死与终止、RPC / HTTP 及 Redis / MySQL 调用延迟，以及 Java 方法异常、线程池饱和和内存溢出等演练场景。</li>
+                <li>掌握<strong>生产流量驱动的 AI 用例生成</strong>，涵盖 AI 扫描线上流量、实时特征计算、样本标准化入库，以及基于入库样本自动生成测试用例。</li>
+                <li>担任<strong>大数据测试一号位</strong>，按日期、分区和业务状态核对源表与业务表数据量，逐层检查总行数、重复行数与重复率、空字符串、NULL、零值、指定取值和字段长度上下界，识别数据丢失、重复和截断，并发现多起数据问题。</li>
+                <li>基于离线数据开展<strong>资损防控</strong>，通过正向与逆向对账核验金额、商品和数量的一致性，排查赠品与附件超发风险。编写多条资损防控脚本，沉淀可复用的数据比对与资损扫描工具集。</li>
+                <li>通过<strong>全链路日志追踪</strong>关联上下游调用，沿数据处理链路缩小问题范围，结合 Debug 检查代码执行路径与中间数据，定位异常发生的环节。</li>
                 <li>负责测试环境搭建、维护与持续迭代；输出新人培训课程与实操手册。</li>
               </ul>
 
@@ -204,6 +225,21 @@
 
         <section id="projects">
           <h2><span class="resume-section-no">03</span>项目经历</h2>
+
+          <div class="resume-entry">
+            <div class="resume-entry-head">
+              <h3 class="resume-entry-title">ai-skill-kit · B 交易测试 Skill 合集</h3>
+              <span class="resume-entry-org">项目主导 · B 交易质量工程</span>
+            </div>
+            <div class="resume-entry-body">
+              <p>主导建设可用于搭建 B 交易 Agent 的 Skill 合集，为后续 B 端测试 Agent 提供可复用的业务知识与测试能力。</p>
+              <ul>
+                <li>将 B 交易知识和 PRD 理解接入测试流程，对接其他测试平台，支持测试用例跨平台同步与执行。</li>
+                <li>集中维护公共脚本、接口协议和通用测试闭环模板，构建业务 Skill 时自动打包公共能力，支持各 Skill 独立构建与使用。</li>
+                <li>通过 Patch 在通用模板上叠加业务知识和差异化配置，复用公共流程并支持按业务场景定制。</li>
+              </ul>
+            </div>
+          </div>
 
           <div class="resume-entry">
             <div class="resume-entry-head">
@@ -417,7 +453,7 @@
 
             <div class="resume-skill">
               <b>MBT 用例生成 / AI 评测体系</b>
-              <span>深度参与集团 dongTDD 大模型用例生成 skill 研发与政企业务落地，主导 BAGENT 全链路质量保障。</span>
+              <span>深度参与集团 dongTDD 大模型用例生成 skill 研发与政企业务落地，主导 BAGENT 全链路质量保障。掌握生产流量驱动的 AI 用例生成、评测数据构建和 Web UI 自动化。</span>
               <ul>
                 <li>五阶段 MBT 流水线：需求解析 → 模型构建 → 路径生成 → 用例合成 → 评审输出。</li>
                 <li>多源输入：PRD/TRD、源代码、OpenAPI/GraphQL、Postman 集合。</li>
@@ -470,7 +506,7 @@
 
             <div class="resume-skill">
               <b>数据库 / 数据治理 / 缓存</b>
-              <span>熟悉 MySQL 索引/锁/MVCC/事务/日志及优化、Redis 缓存场景、pgvector + HNSW 向量检索；具备数据治理、资损防控实战经验。</span>
+              <span>熟悉 MySQL 索引、锁、MVCC、事务、日志及优化，以及 Redis 缓存和 pgvector + HNSW 向量检索。掌握数据探查、分层对账和完整性校验，关注数据链路稳定性、性能成本与治理安全。具备数据治理和资损防控实战经验。</span>
               <div class="resume-skill-tags">
                 <span class="resume-stack-tag">MySQL</span>
                 <span class="resume-stack-tag">Redis</span>
@@ -481,8 +517,8 @@
             </div>
 
             <div class="resume-skill">
-              <b>测试 / DevOps / 压测</b>
-              <span>主导精准测试平台建设（JaCoCo + 字节码插桩）；熟悉 Docker / K8s / Jenkins CI/CD；具备全链路压测与性能基线建设能力。</span>
+              <b>测试 / DevOps / 稳定性验证</b>
+              <span>主导精准测试平台建设（JaCoCo + 字节码插桩）。熟悉 Docker / K8s / Jenkins CI/CD。掌握流量录制回放、全链路压测与性能基线建设，有故障演练参与经验。能结合全链路日志追踪与 Debug 排查跨服务问题。</span>
               <div class="resume-skill-tags">
                 <span class="resume-stack-tag">JaCoCo</span>
                 <span class="resume-stack-tag">精准测试</span>
