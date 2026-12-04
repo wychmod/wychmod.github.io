@@ -6,14 +6,18 @@
 
 ```text
 resume-pdf/
-├── build_resume.js                                     # PDF 导出脚本（带版面指标检测）
-├── package.json                                        # 依赖与快捷构建命令
+├── build_resume.js                                      # PDF 导出脚本（带版面指标检测）
+├── package.json                                         # 依赖与快捷构建命令
 ├── source/
-│   ├── resume-stepfun.html                             # 阶跃星辰定制版源码
-│   ├── resume-master.html                              # 通用/主模板源码
-│   └── resume-photo.jpg                                # 证件照（HTML 内相对路径 ./resume-photo.jpg）
-└── dist/
-    └── 韦语轩-阶跃星辰-测试开发工程师(数据生产平台).pdf  # 已导出的阶跃星辰 PDF
+│   ├── resume-stepfun.html                              # 阶跃星辰定制版源码
+│   ├── resume-tencent-harness.html                      # 腾讯 Harness 评测（办公 Agent）定制版源码
+│   ├── resume-master.html                               # 通用/主模板源码
+│   └── resume-photo.jpg                                 # 证件照（HTML 内相对路径 ./resume-photo.jpg）
+├── dist/
+│   ├── 韦语轩-阶跃星辰-测试开发工程师(数据生产平台).pdf # 阶跃星辰 PDF
+│   └── 韦语轩-腾讯-Harness评测工程师(办公Agent).pdf     # 腾讯 Harness 评测 PDF
+└── interview/
+    └── 腾讯-Harness评测(办公Agent)-面试场景模拟与话术.md # 面试场景模拟与追问剧本
 ```
 
 ## 在新电脑上使用
@@ -31,6 +35,9 @@ npx playwright install chromium
 ```bash
 # 导出阶跃星辰定制版（默认）
 npm run build:stepfun
+
+# 导出腾讯 Harness 评测（办公 Agent）定制版
+npm run build:tencent
 
 # 导出通用/主模板版
 npm run build:master
