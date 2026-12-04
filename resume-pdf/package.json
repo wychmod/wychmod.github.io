@@ -7,6 +7,7 @@
     "build": "node build_resume.js",
     "build:stepfun": "node build_resume.js source/resume-stepfun.html \"dist/韦语轩-阶跃星辰-测试开发工程师(数据生产平台).pdf\"",
     "build:tencent": "node build_resume.js source/resume-tencent-harness.html \"dist/韦语轩-腾讯-Harness评测工程师(办公Agent).pdf\"",
+    "build:dcd": "node build_resume.js source/resume-dcd.html \"dist/韦语轩-懂车帝-Agent测试开发工程师.pdf\"",
     "build:master": "node build_resume.js source/resume-master.html \"dist/韦语轩-测试开发简历.pdf\""
   },
   "dependencies": {

@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>韦语轩 - Agent 测试开发工程师简历</title>
+  <style>
+    :root {
+      --ink-950: #131916;
+      --ink-900: #1b2420;
+      --ink-700: #2e3632;
+      --ink-500: #57605b;
+      --ink-400: #78807b;
+      --emerald: #0f6b4a;
+      --emerald-soft: #eaf4ef;
+      --emerald-line: #c3dfd3;
+      --gold-ink: #7d5f24;
+      --gold-soft: #f7f2e6;
+      --gold-line: #e4d6b5;
+      --paper-tint: #f7f6f2;
+      --card-tint: #faf9f6;
+      --line: #dfdcd3;
+      --line-light: #ece9e2;
+      --font-sans: "MiSans", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+      --font-mono: "Consolas", "Cascadia Mono", ui-monospace, monospace;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background: #e9e6de;
+      color: var(--ink-700);
+      font-family: var(--font-sans);
+      font-size: 8.45pt;
+      line-height: 1.46;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: var(--emerald);
+      text-decoration: none;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 7.45pt;
+      color: var(--ink-900);
+      background: rgba(15, 107, 74, 0.065);
+      padding: 0.5px 3px;
+      border-radius: 2.5px;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 12px auto;
+      background: #ffffff;
+      padding: 8.8mm 12.2mm 8.2mm 12.2mm;
+      box-shadow: 0 8px 30px rgba(19, 25, 22, 0.14);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .page-1 {
+      page-break-after: always;
+    }
+
+    .page-1 .hero-card {
+      margin-bottom: 11px;
+      padding: 10px 13.5px 9.5px 14px;
+    }
+
+    .page-1 .section {
+      margin-bottom: 11px;
+    }
+
+    .page-1 .skills-grid {
+      gap: 4.5px;
+    }
+
+    .page-1 .skill-row {
+      font-size: 8.1pt;
+      line-height: 1.49;
+    }
+
+    .page-1 .work-block {
+      margin-bottom: 8px;
+    }
+
+    .page-1 .work-subhead {
+      font-size: 8.5pt;
+      margin-bottom: 3px;
+    }
+
+    .page-1 .bullets {
+      gap: 3.2px;
+    }
+
+    .page-1 .bullets li {
+      font-size: 8.1pt;
+      line-height: 1.49;
+    }
+
+    .page-1 .intern-wrap {
+      margin-top: 8.5px;
+      padding-top: 7px;
+    }
+
+    .page-1 .intern-desc {
+      font-size: 8.05pt;
+      line-height: 1.47;
+    }
+
+    .page-2 {
+      page-break-after: auto;
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+
+    .top-accent-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3.5px;
+      background: linear-gradient(90deg, var(--ink-950) 0%, var(--ink-950) 70%, var(--emerald) 70%, var(--emerald) 100%);
+    }
+
+    /* ================= Page 1 Header ================= */
+    .hero-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 13px;
+      background: var(--paper-tint);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 9.5px 13px 9px 14px;
+      margin-bottom: 9.5px;
+    }
+
+    .hero-main {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: nowrap;
+      gap: 8px;
+      margin-bottom: 3.5px;
+    }
+
+    .hero-name {
+      font-size: 19.5pt;
+      font-weight: 700;
+      color: var(--ink-950);
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .hero-role-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 8.05pt;
+      font-weight: 600;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-line);
+      border-radius: 4px;
+      padding: 1px 7px;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+
+    .hero-meta-inline {
+      font-size: 7.45pt;
+      color: var(--ink-500);
+      margin-left: auto;
+      white-space: nowrap;
+    }
+
+    .hero-summary {
+      font-size: 8.08pt;
+      color: var(--ink-700);
+      line-height: 1.44;
+      margin-bottom: 5.5px;
+      text-align: justify;
+    }
+
+    .hero-summary strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 4.5px;
+      margin-bottom: 6px;
+    }
+
+    .award-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 7.15pt;
+      font-weight: 600;
+      padding: 1px 5.5px;
+      border-radius: 3px;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+
+    .award-chip.gold {
+      background: var(--gold-soft);
+      color: var(--gold-ink);
+      border: 1px solid var(--gold-line);
+    }
+
+    .award-chip.green {
+      background: var(--emerald-soft);
+      color: var(--emerald);
+      border: 1px solid var(--emerald-line);
+    }
+
+    .award-chip.slate {
+      background: #ffffff;
+      color: var(--ink-900);
+      border: 1px solid var(--line);
+    }
+
+    .hero-contacts {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 7.55pt;
+      color: var(--ink-500);
+      padding-top: 4.5px;
+      border-top: 1px dashed var(--line);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 3.5px;
+      color: var(--ink-700);
+      white-space: nowrap;
+    }
+
+    .contact-item svg {
+      width: 10.5px;
+      height: 10.5px;
+      color: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    .contact-item a {
+      color: var(--ink-900);
+      font-family: var(--font-mono);
+      font-size: 7.45pt;
+    }
+
+    .contact-item.mono {
+      font-family: var(--font-mono);
+      font-size: 7.45pt;
+    }
+
+    .hero-photo-wrap {
+      flex-shrink: 0;
+      width: 23.2mm;
+      height: 30.5mm;
+      border-radius: 5px;
+      overflow: hidden;
+      border: 1.5px solid #ffffff;
+      box-shadow: 0 0 0 1px var(--line);
+      background: #ffffff;
+      align-self: center;
+    }
+
+    .hero-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+      display: block;
+    }
+
+    /* ================= Page 2 Running Header ================= */
+    .running-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 5px;
+      margin-bottom: 9.5px;
+      border-bottom: 1px solid var(--line);
+      font-size: 7.6pt;
+      color: var(--ink-400);
+    }
+
+    .running-header .rh-left {
+      font-weight: 600;
+      color: var(--ink-900);
+      letter-spacing: 0.02em;
+    }
+
+    .running-header .rh-mid {
+      font-family: var(--font-mono);
+      color: var(--ink-500);
+    }
+
+    .running-header .rh-right {
+      font-family: var(--font-mono);
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    /* ================= Section Headings ================= */
+    .section {
+      margin-bottom: 9px;
+    }
+
+    .page-2 .section {
+      margin-bottom: 11px;
+    }
+
+    .section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      padding-bottom: 3px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+      position: relative;
+    }
+
+    .sec-head::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 26px;
+      height: 2px;
+      background: var(--emerald);
+    }
+
+    .sec-no {
+      font-family: var(--font-mono);
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: var(--emerald);
+      letter-spacing: 0.03em;
+    }
+
+    .sec-title {
+      font-size: 10.3pt;
+      font-weight: 700;
+      color: var(--ink-950);
+      letter-spacing: 0.02em;
+    }
+
+    .sec-en {
+      font-family: var(--font-mono);
+      font-size: 6.9pt;
+      color: var(--ink-400);
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      margin-left: 2px;
+    }
+
+    .sec-extra {
+      margin-left: auto;
+      font-family: var(--font-mono);
+      font-size: 7.5pt;
+      color: var(--emerald);
+    }
+
+    /* ================= 01 Skills Matrix ================= */
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 3.5px;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 33mm 1fr;
+      gap: 9px;
+      align-items: baseline;
+      font-size: 8.05pt;
+      line-height: 1.44;
+    }
+
+    .skill-label {
+      font-weight: 700;
+      color: var(--ink-950);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .skill-label::before {
+      content: "";
+      width: 3px;
+      height: 8.5px;
+      border-radius: 1px;
+      background: var(--emerald);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .skill-val {
+      color: var(--ink-700);
+      text-align: justify;
+    }
+
+    .skill-val strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    /* ================= Work Experience ================= */
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4.5px;
+    }
+
+    .exp-left {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .exp-company {
+      font-size: 9.6pt;
+      font-weight: 700;
+      color: var(--ink-950);
+    }
+
+    .exp-role {
+      font-size: 8.3pt;
+      font-weight: 600;
+      color: var(--emerald);
+    }
+
+    .exp-badge {
+      font-size: 7.1pt;
+      font-weight: 600;
+      color: var(--gold-ink);
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-line);
+      border-radius: 3px;
+      padding: 0.5px 5px;
+    }
+
+    .exp-time {
+      font-family: var(--font-mono);
+      font-size: 7.8pt;
+      color: var(--ink-500);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .work-block {
+      margin-bottom: 6px;
+      padding-left: 8px;
+      border-left: 2px solid var(--emerald-line);
+    }
+
+    .work-block:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .work-subhead {
+      font-size: 8.45pt;
+      font-weight: 700;
+      color: var(--ink-950);
+      margin-bottom: 2.5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sub-tag {
+      font-size: 7pt;
+      font-weight: 600;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 0.5px 5px;
+      border-radius: 3px;
+    }
+
+    .bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5px;
+    }
+
+    .bullets li {
+      position: relative;
+      padding-left: 9.5px;
+      font-size: 7.98pt;
+      line-height: 1.44;
+      color: var(--ink-700);
+      text-align: justify;
+    }
+
+    .bullets li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--emerald);
+      font-size: 7.2pt;
+      line-height: 1.55;
+    }
+
+    .bullets li strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    .metric {
+      color: var(--emerald);
+      font-weight: 700;
+    }
+
+    /* Internships compact */
+    .intern-wrap {
+      margin-top: 6px;
+      padding-top: 5.5px;
+      border-top: 1px dashed var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .intern-item .exp-header {
+      margin-bottom: 1.5px;
+    }
+
+    .intern-item .exp-company {
+      font-size: 8.7pt;
+    }
+
+    .intern-item .exp-role {
+      font-size: 7.95pt;
+      color: var(--ink-500);
+      font-weight: 600;
+    }
+
+    .intern-desc {
+      font-size: 7.95pt;
+      line-height: 1.43;
+      color: var(--ink-700);
+      padding-left: 9.5px;
+      position: relative;
+      text-align: justify;
+    }
+
+    .intern-desc::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--ink-400);
+      font-size: 7.2pt;
+    }
+
+    .intern-desc strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    /* ================= Page 2 Projects ================= */
+    .proj-item {
+      margin-bottom: 8.5px;
+      padding: 7.5px 10px;
+      background: var(--card-tint);
+      border: 1px solid var(--line-light);
+      border-left: 2.5px solid var(--emerald);
+      border-radius: 0 5px 5px 0;
+    }
+
+    .proj-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .proj-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 3.5px;
+    }
+
+    .proj-title-wrap {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: nowrap;
+      gap: 6px;
+    }
+
+    .proj-title {
+      font-size: 9.1pt;
+      font-weight: 700;
+      color: var(--ink-950);
+      white-space: nowrap;
+    }
+
+    .proj-subtitle {
+      font-size: 7.7pt;
+      color: var(--emerald);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .proj-link {
+      font-family: var(--font-mono);
+      font-size: 7.3pt;
+      color: var(--emerald);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .proj-stack-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 4.5px;
+    }
+
+    .stack-pill {
+      font-family: var(--font-mono);
+      font-size: 7pt;
+      color: var(--ink-500);
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+      padding: 0.5px 5px;
+      line-height: 1.3;
+    }
+
+    .proj-item .bullets {
+      gap: 3px;
+    }
+
+    .proj-item .bullets li {
+      font-size: 8.08pt;
+      line-height: 1.46;
+    }
+
+    /* ================= 04 GitHub Open Source Grid ================= */
+    .oss-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7px;
+    }
+
+    .oss-card {
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 6.5px 9px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .oss-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .oss-name {
+      font-family: var(--font-mono);
+      font-size: 8.4pt;
+      font-weight: 700;
+      color: var(--ink-950);
+    }
+
+    .oss-name a {
+      color: var(--ink-950);
+    }
+
+    .oss-tag {
+      font-family: var(--font-mono);
+      font-size: 6.9pt;
+      font-weight: 600;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-line);
+      padding: 0.5px 5px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+
+    .oss-tag.gold {
+      color: var(--gold-ink);
+      background: var(--gold-soft);
+      border-color: var(--gold-line);
+    }
+
+    .oss-desc {
+      font-size: 7.9pt;
+      line-height: 1.44;
+      color: var(--ink-700);
+      text-align: justify;
+    }
+
+    .oss-desc strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    /* ================= 05 Education & Honors ================= */
+    .edu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 7px;
+    }
+
+    .edu-item {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5px;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 8.25pt;
+    }
+
+    .edu-main {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: nowrap;
+      gap: 6px;
+    }
+
+    .edu-school {
+      font-weight: 700;
+      color: var(--ink-950);
+      font-size: 8.7pt;
+    }
+
+    .edu-major {
+      color: var(--ink-700);
+      font-weight: 600;
+      font-size: 8.15pt;
+    }
+
+    .edu-note {
+      color: var(--ink-500);
+      font-size: 7.8pt;
+      padding-left: 1px;
+    }
+
+    .honors-box {
+      background: var(--paper-tint);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 6.5px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .honor-line {
+      font-size: 7.95pt;
+      line-height: 1.44;
+      color: var(--ink-700);
+      display: grid;
+      grid-template-columns: 24mm 1fr;
+      gap: 8px;
+      align-items: baseline;
+    }
+
+    .honor-key {
+      font-weight: 700;
+      color: var(--gold-ink);
+      white-space: nowrap;
+    }
+
+    .honor-val strong {
+      color: var(--ink-950);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .page-footer {
+      margin-top: auto;
+      padding-top: 5px;
+      border-top: 1px solid var(--line-light);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 7.1pt;
+      color: var(--ink-400);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= PAGE 1 ================= -->
+  <div class="page page-1">
+    <div class="top-accent-bar"></div>
+
+    <!-- Header -->
+    <header class="hero-card">
+      <div class="hero-main">
+        <div>
+          <div class="hero-top-row">
+            <h1 class="hero-name">韦语轩</h1>
+            <span class="hero-role-pill">Agent 测试开发工程师 · AI 质效 / Agent 评测 / 质量体系</span>
+            <span class="hero-meta-inline">AI 硕士 · 近3年京东 P5 · 随时到岗</span>
+          </div>
+          <p class="hero-summary">
+            <strong>人工智能研究院硕士</strong>，曾任<strong>京东政企供应链主测（P5）</strong>，兼任 <strong>toB AI 全面化 / 持续交付 / 大数据测试一号位</strong>；深耕 <strong>AI × QA 质效工具与 Skill/Agent 研发、AI Agent 评测体系与数据飞轮、服务端与多端自动化测试</strong>及完整 Harness 工程落地。
+          </p>
+          <div class="hero-badges">
+            <span class="award-chip gold">2024 京东百强新人（Top 0.5%）</span>
+            <span class="award-chip gold">连续 2 年绩效 A（前 15%）</span>
+            <span class="award-chip green">1.5 年连升 3 级（P2→P5）</span>
+            <span class="award-chip slate">26 开源仓库 · 300+ 技术笔记</span>
+          </div>
+        </div>
+        <div class="hero-contacts">
+          <span class="contact-item mono">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            173-7651-2950
+          </span>
+          <span class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="mailto:wychmod@foxmail.com">wychmod@foxmail.com</a>
+          </span>
+          <span class="contact-item">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+            <a href="https://github.com/wychmod">github.com/wychmod</a>
+          </span>
+          <span class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <a href="https://wychmod.github.io">wychmod.github.io</a>
+          </span>
+          <span class="contact-item">男 · 硕士 · 北京</span>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" src="./resume-photo.jpg" alt="韦语轩证件照" />
+      </div>
+    </header>
+
+    <!-- 01 Core Skills -->
+    <section class="section">
+      <div class="sec-head">
+        <span class="sec-no">01</span>
+        <h2 class="sec-title">核心能力与技术栈</h2>
+        <span class="sec-en">Core Competencies</span>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-label">编程与服务端研发</div>
+          <div class="skill-val">
+            精通 <strong>Python</strong>（Pytest / FastAPI / Django / asyncio / 数据与日志分析）与 <strong>Java</strong>（Spring Boot 3 / MyBatis / JVM / 字节码插桩），熟悉 TypeScript / React；算法功底扎实（<strong>LeetCode 500+</strong>，蓝桥杯国二），手写过 Spring 核心框架与分库分表组件。
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">AI × QA 与 Agent 评测</div>
+          <div class="skill-val">
+            精通 <strong>AI 质效工具、Skills 及 QA Agent 研发</strong>（MBT / 流量驱动用例与测试数据生成、GUI Agent 自动化维护与失败归因、<strong>完整 Harness 落地</strong>）；熟悉 <strong>Agent + RAG 分层评测体系</strong>（Trace 轨迹评估、规则/DAG 校验与 LLM-as-a-Judge 校准、评测数据飞轮、Pass@k 稳定性分析），掌握 MCP / A2A 协议。
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">服务端与多端质量保障</div>
+          <div class="skill-val">
+            精通<strong>服务端精准测试</strong>（JaCoCo 无侵入插桩、AST / CodeGraph 变更影响分析）与<strong>性能稳定性</strong>（R2 流量回放 + JSON Diff、全链路压测、JMeter 分布式施压、P99 尾延迟排查、全链路日志 + IDEA Debug）；熟练掌握 <strong>Playwright / Browser-use（Web）</strong>与 <strong>Airtest（移动端）</strong>自动化测试。
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">数据治理与质量基建</div>
+          <div class="skill-val">
+            熟悉 MySQL（索引 / 锁 / MVCC / 调优）、Redis、Kafka / RabbitMQ、Elasticsearch、pgvector；掌握<strong>大数据分层探查与正逆向资损对账</strong>；熟练使用 Docker / GitLab CI / GitHub Actions 构建自动化回归与发布准入质量门禁。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Work Experience -->
+    <section class="section">
+      <div class="sec-head">
+        <span class="sec-no">02</span>
+        <h2 class="sec-title">工作经历</h2>
+        <span class="sec-en">Work Experience</span>
+      </div>
+
+      <!-- JD.com -->
+      <div class="exp-header">
+        <div class="exp-left">
+          <span class="exp-company">京东 · 政企事业部</span>
+          <span class="exp-role">测试开发工程师 / 政企供应链主测（P5 · 实习转正）</span>
+          <span class="exp-badge">1.5年 P2→P5 · 百强新人</span>
+        </div>
+        <span class="exp-time">2023.11 — 2026.09 · 北京</span>
+      </div>
+
+      <div class="work-block">
+        <div class="work-subhead">
+          toB AI 全面化一号位 &amp; AI × QA 质效与 Agent 评测落地
+          <span class="sub-tag">ai-skill-kit · BAGENT 评测 · dongTDD / DongGUI</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>主导建设 B 交易测试代码库（<code>ai-skill-kit</code>）与 QA Agent 落地</strong>：担任政企与 B 交易 <strong>toB AI 全面化一号位</strong>，主导构建可复用的测试 Agent Skill 合集；集中维护公共脚本、接口协议与通用测试闭环模板，通过 <strong>Patch 机制</strong>叠加业务知识与差异化配置实现各 Skill 独立构建，并对接测试平台完成用例跨平台同步执行。</li>
+          <li><strong>AI 驱动的用例生成、自动化维护与问题归因</strong>：深度参与集团 <strong>dongTDD</strong>（语义增强 AST + 链路差异推荐）与<strong>生产流量驱动 AI 用例生成</strong>（流量扫描→特征提取→样本入库→自动生成）；应用 <strong>DongGUI 多 Agent 闭环</strong>（PRD 解析→JS/YAML 用例生成→测试物料构造→BFS 遍历→UI 图像 Diff 与埋点校验→失败用例自动诊断修复），沉淀团队 Harness 规范并在业务线推广。</li>
+          <li><strong>BAGENT 智能体评测体系与 DongEval 数据飞轮</strong>：担任政企 AI 平台 <strong>BAGENT</strong> 测试负责人，覆盖 <strong>AI 选品、商品池洞察、AI PPT、AI 标书制作、方案助手、预算规划、同品识别与文生图</strong>等业务 Agent；主导评测平台与 <strong>DongEval 数据飞轮</strong>建设（规则+模型扩样、流量清洗沉淀 Bad Case），围绕轨迹（Trace）与输出构建 <strong>Agent + RAG 分层指标</strong>及规则/LLM-as-a-Judge 混合评分，输出基线并推动 Prompt 与产品体验改进。</li>
+        </ul>
+      </div>
+
+      <div class="work-block">
+        <div class="work-subhead">
+          复杂业务质量架构、全链路压测与大数据治理
+          <span class="sub-tag">亿级 GMV 主测 · 流量回放与压测 · 大数据一号位</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>复杂业务质量保障与亿级 GMV 主测试</strong>：负责政企商品/价格/库存核心链路及<strong>搜推消息推送链路</strong>质量架构，重点验证多态状态上下架一致性、多渠道黑白名单过滤及同步/MQ/定时补偿三链路最终一致性；担任<strong>工业标品、虚拟组套、OTC 政企售卖</strong>三大亿级 GMV 项目主测，主动协同产研 <span class="metric">10–30+</span> 部门推动设计改进与稳定交付，<strong>关键链路零重大事故</strong>。</li>
+          <li><strong>流量回放、全链路压测与大数据资损防控</strong>：基于 <strong>R2 HTTP 流量录制回放 + JSON Diff</strong> 保障高频迭代回归；主导大促与日常全链路压测（构建贴合真实分布的测试数据、MQ 压测标隔离、并发探顶与 <strong>P99/P99.9 尾延迟</strong>调优）及全链路日志 + IDEA Debug 跨服务排障；兼任<strong>大数据测试一号位</strong>，沉淀分层探查与正逆向资损对账脚本集。</li>
+        </ul>
+      </div>
+
+      <div class="work-block">
+        <div class="work-subhead">
+          持续交付质量体系一号位 &amp; 精准测试平台共建
+          <span class="sub-tag">200+ 应用 CI 门禁 · JaCoCo / dongcoco 插桩</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>200+ 应用质量门禁与精准测试落地</strong>：作为一号位推动研发交付从“无门禁”演进至“分阶段持续交付”，落地代码扫描、自动化回归与开发/测试准入准出卡点覆盖 <span class="metric">200+</span> 应用，交付管控常年<strong>集团前二</strong>；基于 <strong>JaCoCo + 字节码插桩</strong>及集团 <strong>dongcoco</strong> 实现应用级增量覆盖率统计与 CI 拦截，推动核心业务覆盖率由 <span class="metric">50% 提升至 80%</span>。</li>
+        </ul>
+      </div>
+
+      <!-- Internship -->
+      <div class="intern-wrap">
+        <div class="intern-item">
+          <div class="exp-header">
+            <div class="exp-left">
+              <span class="exp-company">上海数字大脑研究院</span>
+              <span class="exp-role">后端开发实习 · 大后端部门</span>
+              <span class="exp-badge">最佳实习生成长奖</span>
+            </div>
+            <span class="exp-time">2023.03 — 2023.06 · 北京</span>
+          </div>
+          <p class="intern-desc">
+            基于 Python 独立研发企业级 <strong>openai-gateway 大模型转发网关</strong>并开源（GitHub <span class="metric">★37</span>），实现多 Key 负载均衡熔断、飞书 OAuth 鉴权及 Redis+MQ 会话去重持久化；交付 6 项业务需求与 4 项数据清洗任务，参与决策中台核心服务优化。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>韦语轩 · AGENT 测试开发工程师简历 · WYCHMOD</span>
+      <span>PAGE 01 / 02</span>
+    </footer>
+  </div>
+
+  <!-- ================= PAGE 2 ================= -->
+  <div class="page page-2">
+    <div class="top-accent-bar"></div>
+
+    <div class="running-header">
+      <span class="rh-left">韦语轩 · Agent 测试开发工程师</span>
+      <span class="rh-mid">github.com/wychmod · wychmod.github.io</span>
+      <span class="rh-right">PAGE 02 / 02</span>
+    </div>
+
+    <!-- 03 Core AI x QA Platforms & Harness Projects -->
+    <section class="section">
+      <div class="sec-head">
+        <span class="sec-no">03</span>
+        <h2 class="sec-title">核心 AI 质效平台与 Harness 工程项目</h2>
+        <span class="sec-en">AI × QA Platforms &amp; Harness Projects</span>
+      </div>
+
+      <!-- Project 1: Test Generator -->
+      <article class="proj-item">
+        <div class="proj-head">
+          <div class="proj-title-wrap">
+            <h3 class="proj-title">Test Generator v2.3.1 · AI 用例生成 Skill 与离线 Agent 评测</h3>
+            <span class="proj-subtitle">npm · WorkBuddy 上架</span>
+          </div>
+          <a class="proj-link" href="https://github.com/wychmod/test-generator">github.com/wychmod/test-generator ↗</a>
+        </div>
+        <div class="proj-stack-bar">
+          <span class="stack-pill">Python / Pytest</span>
+          <span class="stack-pill">Node.js CLI</span>
+          <span class="stack-pill">Agent Skills 标准</span>
+          <span class="stack-pill">ISO/IEC 29119 MBT</span>
+          <span class="stack-pill">BM25 检索</span>
+          <span class="stack-pill">CI 离线 Eval 门禁</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>六阶段 MBT 用例生成流水线 &amp; 幻觉约束</strong>：构建「输入预处理 → 需求分析 → 增量代码 Diff 扫描 → 领域建模 → MBT 状态机/Pairwise 设计 → 用例生成」闭环，集成触发式 <strong>BM25 本地知识库</strong>、双向追溯矩阵与自检加权门禁，单功能用例产出由 <span class="metric">4h 压缩至 15min 内</span>。</li>
+          <li><strong>零网络离线 Agent 评测与三层审计</strong>：自研 <code>.harness/eval/run_eval.py</code> 评测流水线与双校验门禁（<code>check_consistency.py</code> / <code>check_artifacts.py</code>），对「Fixture × 能力矩阵 × 产物契约」交叉验收，集成 <span class="metric">50+ 项三层审计</span>与 Node 18/20/22 CI 矩阵。</li>
+          <li><strong>多宿主产品化与开源推广</strong>：遵循 Agent Skills 标准与渐进披露设计（核心 Prompt 瘦身 <span class="metric">35%</span>），发布 npm CLI 一键激活 <span class="metric">26 个主流 AI 宿主</span>（Claude Code / Codex / Cursor 等），已上架 <strong>WorkBuddy</strong> 官方专家与技能市场。</li>
+        </ul>
+      </article>
+
+      <!-- Project 2: TestAgent -->
+      <article class="proj-item">
+        <div class="proj-head">
+          <div class="proj-title-wrap">
+            <h3 class="proj-title">TestAgent · AI 驱动的智能测试与多端/分布式压测平台</h3>
+            <span class="proj-subtitle">服务端 · Web · 移动端 · MCP</span>
+          </div>
+        </div>
+        <div class="proj-stack-bar">
+          <span class="stack-pill">Python / Django / Pytest</span>
+          <span class="stack-pill">Java 17 / Spring Boot 3</span>
+          <span class="stack-pill">JMeter 5.5 + InfluxDB</span>
+          <span class="stack-pill">Playwright / Browser-use</span>
+          <span class="stack-pill">Airtest</span>
+          <span class="stack-pill">MCP</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>QA Agent 执行引擎与多端自动化编排</strong>：内置 <strong>Agent 执行引擎</strong>（全链路 <code>Trace</code> 追踪与工具预算管控）及 <strong>MCP Server</strong>，统一编排服务端 HTTP 接口/集成测试、<strong>Playwright / Browser-use AI 浏览器自动化</strong>与 <strong>Airtest 移动端测试</strong>，支撑自动化用例生成、执行与异常归因。</li>
+          <li><strong>精准代码变更影响分析</strong>：基于 AST 符号/路由解析缓存（SHA-256 幂等）与 <strong>CodeGraph 依赖图谱</strong>，自动定位 Git 提交影响面与受影响接口路由，驱动精准回归与用例维护。</li>
+          <li><strong>分布式压测引擎与高可靠回传</strong>：基于 <strong>JMeter 5.5 源码级 API</strong> 与施压代理实现多节点线程守恒分摊、CSV 切分防重与 InfluxDB 实时监控；自研流式分块 + Gzip + 双层 SHA-256 校验，将 <span class="metric">1GB / 274 万样本 JTL 压至 15MB（1.4%），回传耗时从 19min 降至 10s+</span>。</li>
+        </ul>
+      </article>
+
+      <!-- Project 3: SableOS -->
+      <article class="proj-item">
+        <div class="proj-head">
+          <div class="proj-title-wrap">
+            <h3 class="proj-title">SableOS · Java 原生企业级私有 Agent Harness OS</h3>
+            <span class="proj-subtitle">自研 ReAct · 沙箱审计 · MCP/A2A</span>
+          </div>
+          <a class="proj-link" href="https://github.com/wychmod/sableos">github.com/wychmod/sableos ↗</a>
+        </div>
+        <div class="proj-stack-bar">
+          <span class="stack-pill">Java 21 / Spring Boot 3</span>
+          <span class="stack-pill">ReAct 推理引擎</span>
+          <span class="stack-pill">会话记忆持久化</span>
+          <span class="stack-pill">白名单安全沙箱</span>
+          <span class="stack-pill">MCP / A2A</span>
+          <span class="stack-pill">全链路审计</span>
+        </div>
+        <ul class="bullets">
+          <li><strong>完整 Agent Harness 运行时落地</strong>：基于 JDK 21 + Spring Boot 3 构建 9 模块私有 Agent 底座，支持「一目录即一 Agent」多技能隔离、可控 <strong>ReAct 推理循环</strong>、会话与记忆持久化及定时调度，实现进程重启后上下文、任务状态与审计记录原样恢复，原生对接 <strong>MCP</strong> 并面向 A2A 演进。</li>
+          <li><strong>强制安全沙箱与全链路审计</strong>：架构层内置文件、命令与网络白名单<strong>强制沙箱隔离</strong>与凭证防落盘机制，覆盖工具调用与执行全链路结构化审计与 Web 管理台，<code>mvn clean verify</code> 全绿交付。</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- 04 GitHub Open Source Portfolio -->
+    <section class="section">
+      <div class="sec-head">
+        <span class="sec-no">04</span>
+        <h2 class="sec-title">GitHub 精选开源作品</h2>
+        <span class="sec-en">Open Source Portfolio</span>
+        <a class="sec-extra" href="https://github.com/wychmod">github.com/wychmod (26 Repos) ↗</a>
+      </div>
+      <div class="oss-grid">
+        <div class="oss-card">
+          <div class="oss-card-head">
+            <span class="oss-name"><a href="https://github.com/wychmod/dsh-mini-superagent">dsh-mini-superagent</a></span>
+            <span class="oss-tag">ESM 零依赖 · npm 已发布</span>
+          </div>
+          <p class="oss-desc">
+            多 Agent 后台派发与任务调度工作台插件：含 10 个派发工具与可审计 JSON 账本，支持 16 项批量任务并发/依赖等待调度与报告自动回流；内置 <span class="metric">678 项单测 + 817 项客户端渲染检查</span>。
+          </p>
+        </div>
+
+        <div class="oss-card">
+          <div class="oss-card-head">
+            <span class="oss-name"><a href="https://github.com/wychmod/FlowHub">FlowHub</a></span>
+            <span class="oss-tag">Java 21 · Outbox + MQ + SSE</span>
+          </div>
+          <p class="oss-desc">
+            企业级异步流式数据导出/导入中心：完整落地幂等键、事务性 Outbox + Publisher Confirm、CAS 并发抢占、租约失效与重启恢复、Keyset 游标防漂移与 SXSSF 恒定内存流式导出。
+          </p>
+        </div>
+
+        <div class="oss-card">
+          <div class="oss-card-head">
+            <span class="oss-name"><a href="https://github.com/wychmod/Request-Record">Request-Record</a> &amp; <a href="https://github.com/wychmod/CommitToDo">CommitToDo</a></span>
+            <span class="oss-tag">测试工具 · 跨端效率</span>
+          </div>
+          <p class="oss-desc">
+            <strong>Request-Record</strong>：面向测开的 Chrome HTTP 流量实时录制与导出插件，助力接口用例编写与调试；<strong>CommitToDo</strong>：将 Git 分支理念引入任务管理的 React/TS PWA 与 Flutter 跨端效率工具。
+          </p>
+        </div>
+
+        <div class="oss-card">
+          <div class="oss-card-head">
+            <span class="oss-name"><a href="https://github.com/wychmod">经典开源组件与技术沉淀</a></span>
+            <span class="oss-tag gold">60+ Stars · 300+ 笔记</span>
+          </div>
+          <p class="oss-desc">
+            <strong>openai-gateway</strong>（<span class="metric">★37</span>，大模型多 Key 网关）· <strong>mini-spring</strong>（<span class="metric">★24</span>，手写 IOC/AOP/MVC）· <strong>db-router-springboot-starter</strong>（分库分表）· <strong>wychmod.github.io</strong>（300+ 篇笔记，沉淀 13 章节 Harness 与 Agent 评测方法论）。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Education & Honors -->
+    <section class="section">
+      <div class="sec-head">
+        <span class="sec-no">05</span>
+        <h2 class="sec-title">教育背景与荣誉奖项</h2>
+        <span class="sec-en">Education &amp; Honors</span>
+      </div>
+
+      <div class="edu-list">
+        <div class="edu-item">
+          <div class="edu-row">
+            <div class="edu-main">
+              <span class="edu-school">北京石油化工学院 · 人工智能研究院</span>
+              <span class="edu-major">智能医疗 / 人工智能方向 · 全日制硕士</span>
+            </div>
+            <span class="exp-time">2021.09 — 2024.06 · 北京</span>
+          </div>
+          <div class="edu-note">国家发明专利 2 项（医疗深度学习 / 心电数据集与集成建模）· 横向智能医疗课题 2 项 · 智能医疗实验室学生负责人</div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-row">
+            <div class="edu-main">
+              <span class="edu-school">浙江传媒学院</span>
+              <span class="edu-major">信息管理与信息系统 · 全日制本科</span>
+            </div>
+            <span class="exp-time">2016.09 — 2020.06 · 杭州</span>
+          </div>
+          <div class="edu-note">浙江省优秀毕业生 · 浙江省新苗人才计划 · 603 实验室后端核心开发与多次竞赛获奖</div>
+        </div>
+      </div>
+
+      <div class="honors-box">
+        <div class="honor-line">
+          <span class="honor-key">工作重量级奖项</span>
+          <span class="honor-val">
+            <strong>2024 京东集团「百强新人」</strong>（同届 2 万人 Top 0.5%）· <strong>连续两年年度绩效 A</strong>（集团前 15%）· <strong>一年半晋升 3 次（P2→P5）</strong>· 集团/部门级项目荣誉表彰 · 上海数字大脑研究院最佳实习生成长奖
+          </span>
+        </div>
+        <div class="honor-line">
+          <span class="honor-key">竞赛与科研专利</span>
+          <span class="honor-val">
+            <strong>蓝桥杯程序设计国赛二等奖 / 北京市一等奖</strong> · <strong>国家发明专利 2 项</strong> · 大学生服务外包创新创业国赛三等奖 · 校一等奖学金 ×2 · 浙报“阿里”二等奖学金 · “互联网+”及多媒体设计大赛三等奖
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>ALL LINKS CLICKABLE · VERIFIED AT GITHUB.COM/WYCHMOD &amp; WYCHMOD.GITHUB.IO</span>
+      <span>PAGE 02 / 02</span>
+    </footer>
+  </div>
+
+</body>
+</html>
