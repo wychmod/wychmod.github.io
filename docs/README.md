@@ -14,6 +14,18 @@
   </div>
   <div class="home-recent-list">
     <!-- 序号由 CSS counter 按 DOM 顺序自动生成, 维护时只增删行, 不要手写编号 -->
+    <a class="home-recent-row" data-motion="fade-up" href="#/md/07-求职/50-FlowHub项目面经.md">
+      <span class="home-recent-num"></span>
+      <div class="home-recent-main">
+        <h3 class="home-recent-title">FlowHub 项目面经</h3>
+        <p class="home-recent-excerpt">从一次订单导出讲清可靠异步任务，附测开和 Agent 开发话术。</p>
+      </div>
+      <div class="home-recent-meta">
+        <span class="home-recent-cat" style="--cat-color:var(--kg-6)">面试求职</span>
+        <span class="home-recent-date">2026-12-07</span>
+      </div>
+      <span class="home-recent-arrow" aria-hidden="true">→</span>
+    </a>
     <a class="home-recent-row" data-motion="fade-up" href="#/md/07-求职/40-Agent与RAG评测面试.md">
       <span class="home-recent-num"></span>
       <div class="home-recent-main">
@@ -29,20 +41,8 @@
     <a class="home-recent-row" data-motion="fade-up" href="#/md/05-AI与Agent/70-FDE实战/README.md">
       <span class="home-recent-num"></span>
       <div class="home-recent-main">
-        <h3 class="home-recent-title">FDE 实战笔记：6 章从进场到产品化</h3>
+        <h3 class="home-recent-title">FDE 实战笔记</h3>
         <p class="home-recent-excerpt">从 FDE 是什么、怎么进场，到评估、上生产、定价与职业选择，一组可以当项目手册用的笔记。</p>
-      </div>
-      <div class="home-recent-meta">
-        <span class="home-recent-cat" style="--cat-color:var(--kg-4)">AI 与 Agent</span>
-        <span class="home-recent-date">2026-12-01</span>
-      </div>
-      <span class="home-recent-arrow" aria-hidden="true">→</span>
-    </a>
-    <a class="home-recent-row" data-motion="fade-up" href="#/md/05-AI与Agent/70-FDE实战/00-认知篇-FDE是什么.md">
-      <span class="home-recent-num"></span>
-      <div class="home-recent-main">
-        <h3 class="home-recent-title">FDE 认知篇：它是什么，为什么是现在</h3>
-        <p class="home-recent-excerpt">用「对什么结果负责、做完沉淀了什么」两把尺子，分清咨询、外包、实施与售前。</p>
       </div>
       <div class="home-recent-meta">
         <span class="home-recent-cat" style="--cat-color:var(--kg-4)">AI 与 Agent</span>
@@ -291,7 +291,7 @@
         <span class="sm-domain-num">07</span>
         <span class="sm-domain-body">
           <span class="sm-domain-title"><i class="sm-dot" style="background:var(--kg-6)" aria-hidden="true"></i>面试求职</span>
-          <span class="sm-domain-desc">面试方法论、Java/Python 速查、实习与校招、AI 评测。</span>
+          <span class="sm-domain-desc">面试方法论、Java/Python 速查、实习与校招、AI 评测和项目面经。</span>
         </span>
         <span class="sm-domain-arrow" aria-hidden="true">↓</span>
       </summary>
@@ -301,6 +301,7 @@
         <li><a href="#/md/07-求职/20-Python面试.md">Python 面试核心速查</a><span>基础 / 数据结构 / 设计模式</span></li>
         <li><a href="#/md/07-求职/30-实习与校招.md">实习与校招</a><span>实习面试 + 校招投递</span></li>
         <li><a href="#/md/07-求职/40-Agent与RAG评测面试.md">Agent 与 RAG 评测面试速查</a><span>6 + 4 项基线指标 / Rubric / 建设路径</span></li>
+        <li><a href="#/md/07-求职/50-FlowHub项目面经.md">FlowHub 项目面经</a><span>订单导出 / STAR 讲法 / 常见追问</span></li>
       </ul>
     </details>
     <!-- 08 过时技术 -->
